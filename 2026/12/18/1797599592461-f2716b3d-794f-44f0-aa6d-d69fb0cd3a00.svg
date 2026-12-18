@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="149" viewBox="0 0 248 149">
+<rect width="100%" height="100%" fill="white" rx="3"/>
+<g stroke="#151515" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M14 37L73 37" />
+<path d="M73 37H109.0M139.0 37H155.0M195.0 37H231" />
+<rect x="109.0" y="31.5" width="30" height="11"/>
+<path d="M155.0 37a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0a5 5 0 0 1 10 0" />
+<path d="M14 135L231 135" />
+<circle cx="14" cy="37" r="3.4" fill="white"/>
+<circle cx="14" cy="135" r="3.4" fill="white"/>
+<circle cx="231" cy="37" r="3.4" fill="white"/>
+<circle cx="231" cy="135" r="3.4" fill="white"/>
+<path d="M52 37V61.0m0 50V135M37 73.0v-12h30v9M37 99.0v12h30v-9" />
+<rect x="32" y="73" width="10" height="26"/>
+<path d="M67 70.0a4 4 0 0 1 0 8a4 4 0 0 1 0 8a4 4 0 0 1 0 8a4 4 0 0 1 0 8" />
+<text x="152" y="22" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">R<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan> + jX<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+<text x="133" y="92" font-size="18" stroke="none" fill="#151515" font-style="italic" font-family="Times New Roman, STIX Two Text, serif" text-anchor="middle">G<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan> − jB<tspan dy="4.5" font-size="13.32">T</tspan><tspan dy="-4.5">&#8203;</tspan></text>
+</g>
+</svg>
